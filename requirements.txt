@@ -1,0 +1,7 @@
+langchain
+langgraph
+langchain-openai
+langchain-google-genai
+typing_extensions
+python-dotenv
+streamlit
